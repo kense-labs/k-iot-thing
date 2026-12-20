@@ -1,0 +1,8 @@
+{
+  "scope": "W3C Web of Things (WoT) 设备能力描述校验器，验证设备 ID、安全模式 (bearer/psk/cert) 与属性/动作/事件交互声明总数。",
+  "domain": "设备 ID、安全模式与交互能力计数共 16 组 Thing Description 验证。",
+  "mutant": [
+    "    if total_affordances <= 0 {",
+    "    if total_affordances < 0 {"
+  ]
+}
