@@ -1,7 +1,7 @@
 namespace iot_thing;
 
 import std;
-import .internal.core;
+import .internal.iot_thing_core;
 
 struct ThingDesc {
     ok:               bool = false,
@@ -18,7 +18,7 @@ fn thing_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn describe_device(device_id: i64, sec_scheme: i64, props: i64, actions: i64, events: i64) -> ThingDesc {
-    if device_id <= 0 || !core::valid_sec_scheme(sec_scheme) || props < 0 || actions < 0 || events < 0 {
+    if device_id <= 0 || !iot_thing_core::valid_sec_scheme(sec_scheme) || props < 0 || actions < 0 || events < 0 {
         return ThingDesc { ok: false, rc: 1, .. };
     }
     let total_affordances = props + actions + events;
