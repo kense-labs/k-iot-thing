@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `328e1c9d8dc6ce134f9223a4ba5a754368fa189f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `2122f1494b8deb28cc6665c4d76a51e84a2742ce`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为W3C Web of Things (WoT) 设备能力描述校验器，验证设备 ID、安全模式 (bearer/psk/cert) 与属性/动作/事件交互声明总数。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 5 个，为假的有 11 个。
 - 输入边界为设备 ID、安全模式与交互能力计数共 16 组 Thing Description 验证。
